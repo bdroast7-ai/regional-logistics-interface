@@ -1,0 +1,201 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║                                                                       ║
+║   ███████╗ ██████╗ ██████╗ ██████╗  ██████╗    ফর্দ                ║
+║   ██╔════╝██╔═══██╗██╔══██╗██╔══██╗██╔═══██╗                        ║
+║   █████╗  ██║   ██║██████╔╝██║  ██║██║   ██║                        ║
+║   ██╔══╝  ██║   ██║██╔══██╗██║  ██║██║   ██║                        ║
+║   ██║     ╚██████╔╝██║  ██║██████╔╝╚██████╔╝                        ║
+║   ╚═╝      ╚═════╝ ╚═╝  ╚═╝╚═════╝  ╚═════╝                         ║
+║                                                                       ║
+║   Joypurhat Delivery Management System                               ║
+║   FREE • SECURE • EASY TO USE                                        ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 🚀 QUICK START - GET RUNNING IN 3 MINUTES!                         │
+└─────────────────────────────────────────────────────────────────────┘
+
+STEP 1: OPEN THE APP
+   → Double-click: dist/index.html
+   → Works in any browser (Chrome, Firefox, Edge, Safari)
+
+STEP 2: LOGIN AS ADMIN
+   → Click "Admin Login" button
+   → Username: admin
+   → Password: admin123
+   → Click Login
+
+STEP 3: ADD YOUR RIDERS
+   → Click "+ Add Rider"
+   → Enter name (e.g., "Karim")
+   → Enter phone (e.g., "01712345678")
+   → Click "Add Rider"
+   → COPY the Rider ID and Password shown!
+   → Share with your rider via WhatsApp
+
+STEP 4: START TAKING ORDERS!
+   → Share the app link/file with customers
+   → Customers click "Place an Order"
+   → Riders login and accept orders
+   → Everyone can track in real-time!
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 🔐 DEFAULT LOGIN CREDENTIALS                                        │
+└─────────────────────────────────────────────────────────────────────┘
+
+ADMIN (Full Control):
+   Username: admin
+   Password: admin123
+
+RIDER 1 (For Testing):
+   Rider ID: R001
+   Password: rider123
+
+RIDER 2 (For Testing):
+   Rider ID: R002
+   Password: rider123
+
+CUSTOMERS:
+   No login needed! Just place order and get Order ID
+
+⚠️  CHANGE THESE PASSWORDS AFTER FIRST USE! ⚠️
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 👥 WHO DOES WHAT?                                                   │
+└─────────────────────────────────────────────────────────────────────┘
+
+CUSTOMERS (Anyone):
+   ✓ Click "Place an Order"
+   ✓ Choose delivery or food order
+   ✓ Enter pickup and delivery location
+   ✓ Get Order ID
+   ✓ Track order status
+   ✓ NO LOGIN NEEDED!
+
+RIDERS (Need to login):
+   ✓ Click "Rider Login"
+   ✓ Enter Rider ID and Password
+   ✓ See all pending orders
+   ✓ Accept orders
+   ✓ Mark as picked up
+   ✓ Mark as delivered
+
+ADMIN (Owner - Need to login):
+   ✓ Click "Admin Login"
+   ✓ Enter username and password
+   ✓ Add/edit menu items
+   ✓ Add new riders
+   ✓ View all orders
+   ✓ See statistics
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 📱 HOW TO SHARE?                                                    │
+└─────────────────────────────────────────────────────────────────────┘
+
+METHOD 1: Send File (Easiest)
+   → Send dist/index.html via WhatsApp
+   → Recipients open it in browser
+   → Works offline!
+
+METHOD 2: Free Hosting (Best for many users)
+   → Upload to Netlify.com (free)
+   → OR GitHub Pages (free)
+   → Get a URL like: fordo.netlify.app
+   → Share URL with everyone
+
+METHOD 3: Local Network
+   → All on same WiFi?
+   → Share your local IP address
+   → Everyone connects to same file
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 💰 COSTS                                                            │
+└─────────────────────────────────────────────────────────────────────┘
+
+   Web Application:        ৳0 (FREE)
+   Hosting:                ৳0 (FREE)
+   Database:               ৳0 (FREE)
+   Maps:                   ৳0 (FREE)
+   Support:                ৳0 (FREE)
+   Monthly Fee:            ৳0 (FREE)
+   ────────────────────────────────
+   TOTAL:                  ৳0 FOREVER!
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ ✨ FEATURES                                                         │
+└─────────────────────────────────────────────────────────────────────┘
+
+   ✅ Secure login system
+   ✅ Real-time order tracking
+   ✅ GPS location selection
+   ✅ Interactive maps
+   ✅ Food menu management
+   ✅ Rider management
+   ✅ Order statistics
+   ✅ Schedule deliveries
+   ✅ Works on mobile
+   ✅ Bangla language support
+   ✅ Zero hosting costs
+   ✅ Own your data
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 📚 NEED HELP?                                                       │
+└─────────────────────────────────────────────────────────────────────┘
+
+   📖 README.md              - Complete documentation
+   📖 SETUP_GUIDE.md         - Detailed setup instructions
+   📖 DEFAULT_CREDENTIALS.md - All login information
+   📖 FORDO_SUMMARY.md       - Overview and tips
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 🎯 FIRST DAY CHECKLIST                                             │
+└─────────────────────────────────────────────────────────────────────┘
+
+   [ ] Open dist/index.html
+   [ ] Login as admin (admin/admin123)
+   [ ] Change admin password (see SETUP_GUIDE.md)
+   [ ] Add your menu items (if food delivery)
+   [ ] Add your riders
+   [ ] Share Rider IDs and passwords with riders
+   [ ] Test: Place a fake order
+   [ ] Test: Rider accepts order
+   [ ] Test: Track order
+   [ ] Share app link/file with first customers
+   [ ] Backup your data (see SETUP_GUIDE.md)
+   [ ] Start taking real orders! 🚀
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ ⚠️  IMPORTANT REMINDERS                                             │
+└─────────────────────────────────────────────────────────────────────┘
+
+   ⚡ Data stored in browser - BACKUP REGULARLY!
+   ⚡ Change default passwords immediately
+   ⚡ Share Rider credentials securely
+   ⚡ Keep Order IDs safe for tracking
+   ⚡ Internet needed for maps (but app works offline)
+   ⚡ Same browser = same data (use one main browser)
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 🎊 SUCCESS TIPS                                                     │
+└─────────────────────────────────────────────────────────────────────┘
+
+   💡 Respond to orders within 2 minutes
+   💡 Keep menu updated daily
+   💡 Backup data every Sunday
+   💡 Train riders on the app
+   💡 Ask customers for feedback
+   💡 Share success stories on social media
+   💡 Expand menu based on popular items
+   💡 Add more riders as business grows
+
+╔═══════════════════════════════════════════════════════════════════════╗
+║                                                                       ║
+║                     YOU'RE ALL SET! 🎉                               ║
+║                                                                       ║
+║              Open dist/index.html and start now!                      ║
+║                                                                       ║
+║                    FORDO - ফর্দ                                      ║
+║        Making delivery simple in Joypurhat 🇧🇩💚                     ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝

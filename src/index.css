@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fordo: #00AB66;
+  --color-fordo-light: #00C975;
+  --color-fordo-dark: #008F56;
+}

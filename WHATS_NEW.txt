@@ -1,0 +1,238 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║                                                                       ║
+║                   🎉 FORDO - ফর্দ | WHAT'S NEW                       ║
+║                         Version 2.0 Update                            ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ ✅ ISSUE #1: ORDER PLACE BUTTON - FIXED!                           │
+└─────────────────────────────────────────────────────────────────────┘
+
+BEFORE: Button sometimes didn't work, no feedback
+AFTER:  ✅ Full validation before submission
+        ✅ Clear error messages
+        ✅ Success message with Order ID
+        ✅ Confirmation before navigation
+
+WHAT YOU'LL SEE:
+- If fields are missing → Clear alert telling you what's needed
+- On success → "✅ Order placed successfully! Your Order ID: 123456"
+- Better user experience!
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ ✅ ISSUE #2: RIDER PASSWORDS - IMPROVED!                           │
+└─────────────────────────────────────────────────────────────────────┘
+
+BEFORE: Auto-generated "rider123" for everyone
+AFTER:  ✅ Admin sets custom password for each rider
+        ✅ More secure
+        ✅ Easy to remember passwords
+
+NEW ADMIN FLOW:
+┌──────────────────────────────────────────────────────────────┐
+│  Add New Rider                                                │
+│  ┌────────────────┐ ┌────────────────┐ ┌─────────────────┐ │
+│  │ Rider Name     │ │ Phone Number   │ │ Set Password   │ │
+│  │ Karim          │ │ 01712345678    │ │ karim2024      │ │
+│  └────────────────┘ └────────────────┘ └─────────────────┘ │
+│                                                               │
+│  💡 Use simple password the rider can remember (min. 4 char) │
+│                                                               │
+│  [Add Rider]  [Cancel]                                       │
+└──────────────────────────────────────────────────────────────┘
+
+RESULT ALERT:
+  ✅ Rider added successfully!
+  
+  📋 Rider Credentials:
+  Rider ID: R123456  (auto-generated)
+  Password: karim2024  (you set this!)
+  
+  ⚠️ Share these credentials with the rider securely.
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ ✅ ISSUE #3: ITEMS TO PICKUP FIELD - ADDED!                        │
+└─────────────────────────────────────────────────────────────────────┘
+
+BEFORE: Only location, no item details for delivery orders
+AFTER:  ✅ New required field: "What items should the rider pick up?"
+        ✅ Clear text area for detailed descriptions
+        ✅ Visible to rider in dashboard
+        ✅ Shows in order tracking
+
+NEW PICKUP SECTION:
+┌────────────────────────────────────────────────────────────────┐
+│  📍 Pickup Location                                            │
+│  ┌──────────────────────────────────────────────────────────┐ │
+│  │ Enter pickup address                                     │ │
+│  │ Joypurhat Sadar, Main Road                              │ │
+│  └──────────────────────────────────────────────────────────┘ │
+│                                                                 │
+│  📦 What items should the rider pick up? *                     │
+│  ┌──────────────────────────────────────────────────────────┐ │
+│  │ 2 kg chicken from ABC Store                             │ │
+│  │ 1 bag rice                                               │ │
+│  │ Medicine from City Pharmacy                             │ │
+│  └──────────────────────────────────────────────────────────┘ │
+│  Be specific: item names, quantities, and shop names           │
+└────────────────────────────────────────────────────────────────┘
+
+RIDER SEES:
+┌────────────────────────────────────────────────────────────────┐
+│  ITEMS TO PICKUP & INSTRUCTIONS                                │
+│  ┌──────────────────────────────────────────────────────────┐ │
+│  │ Items to pickup:                                         │ │
+│  │ 2 kg chicken from ABC Store                             │ │
+│  │ 1 bag rice                                               │ │
+│  │ Medicine from City Pharmacy                             │ │
+│  │                                                           │ │
+│  │ Additional notes:                                        │ │
+│  │ Please call when you arrive                             │ │
+│  └──────────────────────────────────────────────────────────┘ │
+└────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 📋 COMPLETE LIST OF IMPROVEMENTS                                    │
+└─────────────────────────────────────────────────────────────────────┘
+
+✅ ORDER SUBMISSION
+   • Fixed validation logic
+   • Check all required fields
+   • Clear error messages
+   • Success confirmation with Order ID
+   • Better user feedback
+
+✅ RIDER MANAGEMENT
+   • Admin sets custom passwords (min 4 chars)
+   • Auto-generated unique Rider IDs
+   • 3-field form: Name, Phone, Password
+   • Helpful tips in the form
+   • Better credential display
+
+✅ ORDER DETAILS
+   • New "Items to Pickup" field for delivery orders
+   • Required field with validation
+   • Text area with helpful placeholder
+   • Shows in all views (rider, tracking, admin)
+   • Multi-line formatting preserved
+
+✅ USER EXPERIENCE
+   • Better alerts with emoji
+   • Clear validation messages
+   • Improved form layout
+   • Helper text and tips
+   • Professional confirmations
+
+✅ SECURITY
+   • Custom passwords instead of default
+   • Minimum password length (4 chars)
+   • Admin control over credentials
+   • Secure credential sharing
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 🚀 HOW TO USE NEW FEATURES                                          │
+└─────────────────────────────────────────────────────────────────────┘
+
+FOR CUSTOMERS:
+1. Place order as usual
+2. For DELIVERY orders:
+   → Fill "Items to Pickup" field (NEW!)
+   → Be specific about items, quantities, shop names
+3. Submit order
+4. Get clear confirmation with Order ID
+
+FOR ADMIN:
+1. Click "+ Add Rider"
+2. Enter name and phone as before
+3. SET A PASSWORD (NEW!)
+   → Use something easy to remember
+   → At least 4 characters
+   → Example: "karim2024", "rider01", etc.
+4. Click "Add Rider"
+5. Share both Rider ID and password with rider
+
+FOR RIDERS:
+1. Login with Rider ID and password
+2. View orders
+3. See "ITEMS TO PICKUP" clearly displayed (NEW!)
+4. Know exactly what to collect
+5. Accept and complete orders
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 💡 TIPS FOR BEST RESULTS                                            │
+└─────────────────────────────────────────────────────────────────────┘
+
+✅ WHEN SETTING RIDER PASSWORDS:
+   • Use rider's name + year (e.g., "rahim2024")
+   • Keep it simple but unique
+   • Write it down before adding
+   • Share securely via WhatsApp or phone call
+
+✅ WHEN PLACING DELIVERY ORDERS:
+   • Be very specific in "Items to Pickup"
+   • Include shop names
+   • Mention quantities
+   • Add any special requirements
+   • Example: "2 kg chicken from Star Store, ask for fresh cut"
+
+✅ FOR RIDERS:
+   • Read "Items to Pickup" carefully before accepting
+   • Call customer if anything is unclear
+   • Confirm items at pickup location
+   • Update status after each step
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 📊 VALIDATION RULES                                                 │
+└─────────────────────────────────────────────────────────────────────┘
+
+ORDER FORM:
+✓ Customer name - Required
+✓ Phone number - Required
+✓ Pickup location - Required (map or text)
+✓ Delivery location - Required (map or text)
+✓ Items to pickup - Required (for delivery orders only)
+✓ Menu items - At least 1 selected (for food orders only)
+
+ADD RIDER:
+✓ Rider name - Required
+✓ Phone number - Required
+✓ Password - Required, minimum 4 characters
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ 🎯 WHAT THIS MEANS FOR YOU                                          │
+└─────────────────────────────────────────────────────────────────────┘
+
+FOR BUSINESS OWNER:
+✅ More secure rider management
+✅ Better control over passwords
+✅ Clearer order details
+✅ Fewer mistakes from riders
+✅ More professional service
+
+FOR RIDERS:
+✅ Know exactly what to pickup
+✅ Less confusion
+✅ Faster order completion
+✅ Better customer satisfaction
+✅ Personal passwords
+
+FOR CUSTOMERS:
+✅ Order submission works perfectly
+✅ Can specify exactly what they need
+✅ Clear confirmation
+✅ Better tracking
+✅ Professional service
+
+╔═══════════════════════════════════════════════════════════════════════╗
+║                                                                       ║
+║                    🎊 UPDATE COMPLETE!                               ║
+║                                                                       ║
+║              All issues fixed and improvements added!                 ║
+║                                                                       ║
+║                  Open dist/index.html to try it!                     ║
+║                                                                       ║
+║                    FORDO - ফর্দ | Version 2.0                        ║
+║                Making delivery better every day! 💚                   ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
